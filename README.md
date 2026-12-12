@@ -1,5 +1,3 @@
-# exp_3_vi_characteristics_of_gunn_oscillator
-
 # Experiment 3 — V–I Characteristics of Gunn Oscillator
 
 ---
@@ -77,11 +75,7 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
-
-## Calculation
-
-*(Include your own calculation relevant to the experiment.)*
+<img width="1180" height="1040" alt="WhatsApp Image 2026-12-12 at 08 50 31" src="https://github.com/user-attachments/assets/a63d4bf2-db9c-4a26-989b-960e0fb6a2d2" />
 
 ## Precautions
 
@@ -91,4 +85,4 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Conclusion
 
-*(Write your own.)*
+The experiment confirmed Gunn diode operation through its negative resistance region and showed that proper biasing enables stable microwave frequency and power generation.
